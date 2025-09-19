@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio - Chistes de Programación{% endblock %}
+
+{% block content %}
+    <h1>Chiste de Programación</h1>
+    <div class="joke-box">
+        <img src="{{ image }}" alt="Imagen">
+        <p>{{ joke }}</p>
+    </div>
+    <form action="{{ url_for('next_joke') }}" method="get">
+        <button type="submit">siguiente</button>
+    </form>
+{% endblock %}

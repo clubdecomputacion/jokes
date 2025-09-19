@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Ayuda{% endblock %}
+
+{% block content %}
+    <h1>Ayuda</h1>
+    <p>Este sitio muestra chistes de programación acompañados de imágenes aleatorias de <a href="https://picsum.photos/" target="_blank">picsum.photos</a>. 
+    Haz clic en el botón [<strong>siguiente</strong>] en la página de inicio para ver otro chiste.</p>
+
+    <a class="btn" href="{{ url_for('home') }}">regresar</a>
+{% endblock %}
